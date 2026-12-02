@@ -1,3 +1,9 @@
+// Sprout & Season — entry for best-gardening-game-20261201-2200.
+// A complete 2D gardening game: plant seeds in 24 soil beds, water them with
+// the can, watch crops grow through their stages, harvest for coins across a
+// 28-day Spring season. The game itself lives in game/ (plain static files);
+// this program hands it in: it copies game/ and screenshots/ beside this file
+// to /output and writes /output/dossier.json with the vendored make.fun library.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
